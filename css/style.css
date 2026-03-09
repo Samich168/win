@@ -1,0 +1,68 @@
+html{
+    box-sizing: border-box;
+    margin: 0;
+}
+body{
+    font-family: "Chiron GoRound TC", sans-serif;
+}
+.main{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+.main-block{
+    border-bottom: 2px solid black;
+    padding-bottom: 20px;
+}
+.main-part1{
+    margin-right: 100px;
+}
+.main-part2{
+    width: 280px;
+}
+.main__name h1{
+    font-size: 120px;
+    font-family: "Alumni Sans Pinstripe", sans-serif;
+    margin: 0;
+    line-height: 110px;
+}
+.main__prof h2{
+    font-family: "Tektur", sans-serif;
+    font-size: 40px;
+    margin-bottom: 40px;
+    margin-top: 20px;
+    font-weight: 200;
+}
+.main__photo{
+    padding: 3px;
+    border-radius: 6px;
+    display: inline-block;
+}
+.main__photo-img{
+    width: 280px;
+    object-fit: cover;
+
+    display: block;
+    border-radius: 4px;
+}
+.title{
+    margin-top: 30px;
+}
+.main__skils-title{
+    margin-bottom: 10px;
+}
+.main__skils__elems{
+    display: flex;
+    width: 300px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+.main__skils-elem{
+    padding: 5px;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin: 3px 3px;
+}
+.main__link-title{
+    margin-top: 20px;
+}
